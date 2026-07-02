@@ -1,0 +1,68 @@
+{
+  "top10": {
+    "n_samples": 19,
+    "avg_ss": 79.1963,
+    "median_ss": 29.8007,
+    "avg_p_raw": 120.5809,
+    "avg_p_retrieval": 1.6651,
+    "avg_delta": 118.9157,
+    "pct_successful": 100.0,
+    "pct_failed": 0.0,
+    "pct_irrelevant": 0.0
+  },
+  "top20": {
+    "n_samples": 39,
+    "avg_ss": 44.7533,
+    "median_ss": 17.8644,
+    "avg_p_raw": 69.4329,
+    "avg_p_retrieval": 1.7402,
+    "avg_delta": 67.6927,
+    "pct_successful": 100.0,
+    "pct_failed": 0.0,
+    "pct_irrelevant": 0.0
+  },
+  "top30": {
+    "n_samples": 59,
+    "avg_ss": 32.1071,
+    "median_ss": 10.3276,
+    "avg_p_raw": 49.6736,
+    "avg_p_retrieval": 1.6635,
+    "avg_delta": 48.01,
+    "pct_successful": 100.0,
+    "pct_failed": 0.0,
+    "pct_irrelevant": 0.0
+  },
+  "successful": {
+    "n_samples": 134,
+    "avg_ss": 16.0366,
+    "median_ss": 4.6436,
+    "avg_p_raw": 25.5124,
+    "avg_p_retrieval": 1.9302,
+    "avg_delta": 23.5822,
+    "pct_successful": 100.0,
+    "pct_failed": 0.0,
+    "pct_irrelevant": 0.0
+  },
+  "random_baseline": {
+    "n_samples": 39,
+    "avg_ss": 21.7483,
+    "median_ss": 4.6149,
+    "avg_p_raw": Infinity,
+    "avg_p_retrieval": Infinity,
+    "avg_delta": 28.381,
+    "pct_successful": 71.8,
+    "pct_failed": 10.3,
+    "pct_irrelevant": 17.9
+  },
+  "full": {
+    "n_samples": 199,
+    "avg_ss": 11.1388,
+    "median_ss": 3.178,
+    "avg_p_raw": Infinity,
+    "avg_p_retrieval": Infinity,
+    "avg_delta": 16.3875,
+    "pct_successful": 67.3,
+    "pct_failed": 10.6,
+    "pct_irrelevant": 22.1
+  }
+}
