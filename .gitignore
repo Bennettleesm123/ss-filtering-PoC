@@ -1,0 +1,8 @@
+models/
+data/raw/
+data/qa_pairs/
+data/filtered/
+__pycache__/
+*.pyc
+.DS_Store
+.env

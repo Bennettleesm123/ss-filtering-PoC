@@ -1,0 +1,12 @@
+# datasets
+# transformers
+# mlx
+# mlx-lm
+# pandas
+# matplotlib
+# seaborn
+# jupyter
+# tqdm
+# ollama
+# numpy
+# scikit-learn
